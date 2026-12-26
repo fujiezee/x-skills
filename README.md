@@ -79,6 +79,8 @@ Claims about ranking link to a pinned commit of
 
 - [reddit-skills](https://github.com/fujiezee/reddit-skills): check a
   community's rules before you post on Reddit, and learn from what gets removed.
+- [xiaohongshu-skills](https://github.com/fujiezee/xiaohongshu-skills): turn
+  real experience into Xiaohongshu (RedNote) notes, and learn from your numbers.
 
 ## Development
 
