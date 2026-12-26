@@ -81,6 +81,8 @@ Claims about ranking link to a pinned commit of
   community's rules before you post on Reddit, and learn from what gets removed.
 - [xiaohongshu-skills](https://github.com/fujiezee/xiaohongshu-skills): turn
   real experience into Xiaohongshu (RedNote) notes, and learn from your numbers.
+- [launch-skills](https://github.com/fujiezee/launch-skills): decide whether a
+  product is ready for Show HN or Product Hunt, prepare, and read the result.
 
 ## Development
 
