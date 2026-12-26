@@ -1,0 +1,5 @@
+{
+  "id": "003-remove-comparison",
+  "status": "accepted",
+  "verification": { "unit_tests": "28 passed", "triggers": "18 of 18", "security": "clean" }
+}
