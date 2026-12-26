@@ -101,8 +101,8 @@ Checked at commit `303c941ad2758d42e51c1224782d25782e9dcdb6`, in
 5. Skills trigger on the right requests and stay quiet on unrelated ones, in
    English and Chinese.
 6. A blind comparison against sergebulaev/x-skills uses 20 fixed briefs and the
-   same model. Prompts, outputs, and results are published even if we lose. The
-   README claims superiority only where the results support it.
+   same model. Prompts, outputs, and results are kept in `evals/results`. The
+   README makes no comparison (changed by 002).
 7. Text fetched from X is treated as data. Tests include posts containing
    instructions aimed at the agent.
 8. The repository contains no credentials, personal data, or local machine paths.
