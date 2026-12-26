@@ -8,3 +8,7 @@ __pycache__/
 
 # Author data: never commit
 x-data/
+
+# Norm gate results
+.norm/specs/*/verify-gate.json
+.norm/specs/*/pr-gate.json
