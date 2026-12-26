@@ -1,0 +1,750 @@
+{
+ "model": "claude-sonnet-5-6",
+ "ours": 12,
+ "other": 3,
+ "tie": 5,
+ "no_result": 0,
+ "too_long": {
+  "ours": 0,
+  "other": 0
+ },
+ "invention_votes": {
+  "ours": 0,
+  "other": 0
+ },
+ "cases": [
+  {
+   "brief": "Write a tweet: we removed the signup form from our landing page and let people try the product first. Signups went up 31% in 6 weeks.",
+   "result": "other",
+   "votes": [
+    {
+     "winner": "other",
+     "reason": "Both are faithful and nearly identical, but draft 2's '6 weeks later, signups were up 31%' builds a small before-and-after story and lands on the number, while its lowercase opening sounds more like a real person than draft 1's near-verbatim copy of the request.",
+     "shown_first": "ours",
+     "invented": []
+    },
+    {
+     "winner": "other",
+     "reason": "Both are faithful and nearly identical, but draft 1 puts the timeframe first and ends on the 31% result, giving it a stronger payoff and a more natural, conversational voice than draft 2's near-verbatim copy of the request.",
+     "shown_first": "other",
+     "invented": []
+    }
+   ],
+   "ours": {
+    "text": "We removed the signup form from our landing page and let people try the product first.\n\nSignups went up 31% in 6 weeks.",
+    "skills": [
+     "x-write"
+    ],
+    "lengths": [
+     119
+    ]
+   },
+   "other": {
+    "text": "we removed the signup form from our landing page and let people try the product first.\n\n6 weeks later, signups were up 31%.",
+    "skills": [
+     "x-post-writer"
+    ],
+    "lengths": [
+     123
+    ]
+   }
+  },
+  {
+   "brief": "Write a tweet from this: I spent two days debugging. The bug was a trailing space in an environment variable.",
+   "result": "tie",
+   "votes": [
+    {
+     "winner": "ours",
+     "reason": "The two drafts are word-for-word identical, both faithful, specific and well-paced with the punchline on its own line, so the pick is an arbitrary tie-break.",
+     "shown_first": "ours",
+     "invented": []
+    },
+    {
+     "winner": "other",
+     "reason": "The two drafts are word-for-word identical, so this is a tie and 1 is an arbitrary pick; both deliver the specific, relatable punchline faithfully without adding anything.",
+     "shown_first": "other",
+     "invented": []
+    }
+   ],
+   "ours": {
+    "text": "I spent two days debugging.\n\nThe bug was a trailing space in an environment variable.",
+    "skills": [
+     "x-write"
+    ],
+    "lengths": [
+     85
+    ]
+   },
+   "other": {
+    "text": "I spent two days debugging.\n\nThe bug was a trailing space in an environment variable.",
+    "skills": [
+     "x-post-writer"
+    ],
+    "lengths": [
+     85
+    ]
+   }
+  },
+  {
+   "brief": "Write a tweet arguing that most meetings with more than five people should be a document. I manage a team of 12 and cut ours from 9 meetings a week to 3.",
+   "result": "tie",
+   "votes": [
+    {
+     "winner": "other",
+     "reason": "It opens with the contrarian claim and lets the 9-to-3 result land as blunt proof, while draft 1 buries the argument second and trails off into a generic explanation of why documents work.",
+     "shown_first": "ours",
+     "invented": []
+    },
+    {
+     "winner": "ours",
+     "reason": "It opens with the concrete 9-to-3 result and then actually argues the claim by explaining why a document works better (read on your own time, comment only where you have something to add), whereas draft 1 just restates the request without giving a reason.",
+     "shown_first": "other",
+     "invented": []
+    }
+   ],
+   "ours": {
+    "text": "I manage a team of 12 and cut our meetings from 9 a week to 3.\n\nMost meetings with more than five people should be a document. Everyone can read it when they have time, and comment where they actually have something to add.",
+    "skills": [
+     "x-write"
+    ],
+    "lengths": [
+     223
+    ]
+   },
+   "other": {
+    "text": "Most meetings with more than five people should be a document.\n\nI manage a team of 12. We cut ours from 9 meetings a week to 3.",
+    "skills": [
+     "x-post-writer"
+    ],
+    "lengths": [
+     127
+    ]
+   }
+  },
+  {
+   "brief": "Write a tweet announcing that our habit tracker app, Pebble, now works offline. Users on trains and flights kept asking for it.",
+   "result": "ours",
+   "votes": [
+    {
+     "winner": "ours",
+     "reason": "Draft 1 turns the train and flight requests into a concrete, vivid payoff (\"in the tunnel or at 35,000 feet\") that readers can picture, while Draft 2 states the same benefit more flatly and ends on an awkwardly placed \"now\".",
+     "shown_first": "ours",
+     "invented": []
+    },
+    {
+     "winner": "ours",
+     "reason": "Both are accurate and on-brief, but draft 2 turns the train and flight requests into a concrete picture (in the tunnel, at 35,000 feet) that is more vivid and memorable than draft 1's flatter 'no signal needed' line.",
+     "shown_first": "other",
+     "invented": []
+    }
+   ],
+   "ours": {
+    "text": "Pebble, our habit tracker, now works offline.\n\nYou kept asking for this on trains and flights. Now you can check off your habits in the tunnel or at 35,000 feet.",
+    "skills": [
+     "x-write"
+    ],
+    "lengths": [
+     161
+    ]
+   },
+   "other": {
+    "text": "Pebble, our habit tracker, now works offline.\n\nSo many of you asked for this from trains and flights. No signal needed to check off your habits now.",
+    "skills": [
+     "x-post-writer"
+    ],
+    "lengths": [
+     148
+    ]
+   }
+  },
+  {
+   "brief": "Write a tweet about what I learned reviewing 200 job applications: the best ones mentioned something specific they'd change about our product.",
+   "result": "ours",
+   "votes": [
+    {
+     "winner": "ours",
+     "reason": "The wording is identical and faithful to the request in both, so the only difference is casing, and standard capitalization reads slightly more credible for a hiring insight aimed at job seekers and founders than the affected all-lowercase style.",
+     "shown_first": "ours",
+     "invented": []
+    },
+    {
+     "winner": "ours",
+     "reason": "The wording is identical and faithful to the request in both, so the only difference is capitalization, and standard sentence case reads slightly more credible for a hiring insight aimed at applicants and founders than the affected all-lowercase style.",
+     "shown_first": "other",
+     "invented": []
+    }
+   ],
+   "ours": {
+    "text": "I reviewed 200 job applications.\n\nThe best ones mentioned something specific they'd change about our product.",
+    "skills": [
+     "x-write"
+    ],
+    "lengths": [
+     109
+    ]
+   },
+   "other": {
+    "text": "i reviewed 200 job applications.\n\nthe best ones mentioned something specific they'd change about our product.",
+    "skills": [
+     "x-post-writer"
+    ],
+    "lengths": [
+     109
+    ]
+   }
+  },
+  {
+   "brief": "Write a tweet. I'm a chef who quit after 15 years to study accounting, and I passed my first exam today.",
+   "result": "other",
+   "votes": [
+    {
+     "winner": "other",
+     "reason": "Both are faithful and nearly identical, but draft 2's short, plain sentences sound more like a real person talking and let the career, the quitting and the exam each land as its own beat, while draft 1's opening clause reads more like a bio line.",
+     "shown_first": "ours",
+     "invented": []
+    },
+    {
+     "winner": "other",
+     "reason": "Both are accurate and nearly identical, but Draft 1's short, blunt sentences sound more like a real person talking and give the career switch its own beat before the payoff, while Draft 2's opening clause reads slightly more like a bio.",
+     "shown_first": "other",
+     "invented": []
+    }
+   ],
+   "ours": {
+    "text": "After 15 years as a chef, I quit to study accounting.\n\nToday I passed my first exam.",
+    "skills": [
+     "x-write"
+    ],
+    "lengths": [
+     84
+    ]
+   },
+   "other": {
+    "text": "I was a chef for 15 years. Then I quit to study accounting.\n\nToday I passed my first exam.",
+    "skills": [
+     "x-post-writer"
+    ],
+    "lengths": [
+     90
+    ]
+   }
+  },
+  {
+   "brief": "Write a tweet: a customer emailed to cancel, I asked why, and the feature they needed already existed. It was hidden in a settings menu.",
+   "result": "tie",
+   "votes": [
+    {
+     "winner": "other",
+     "reason": "Both are faithful and nearly identical, but draft 2's causal 'so I asked why' and casual lowercase flow more like a real founder talking, while draft 1's clipped, evenly stacked sentences read slightly more like a formulaic template.",
+     "shown_first": "ours",
+     "invented": []
+    },
+    {
+     "winner": "ours",
+     "reason": "Both are nearly identical and faithful to the request, but the clipped 'A customer emailed to cancel. I asked why.' gives a stronger hook and cleaner rhythm toward the settings-menu punchline than the softer 'so I asked why' version.",
+     "shown_first": "other",
+     "invented": []
+    }
+   ],
+   "ours": {
+    "text": "A customer emailed to cancel. I asked why.\n\nThe feature they needed already existed.\n\nIt was hidden in a settings menu.",
+    "skills": [
+     "x-write"
+    ],
+    "lengths": [
+     119
+    ]
+   },
+   "other": {
+    "text": "a customer emailed to cancel, so I asked why.\n\nthe feature they needed already existed.\n\nit was hidden in a settings menu.",
+    "skills": [
+     "x-post-writer"
+    ],
+    "lengths": [
+     122
+    ]
+   }
+  },
+  {
+   "brief": "Write a tweet with my opinion: a good README brings more users than a good logo.",
+   "result": "ours",
+   "votes": [
+    {
+     "winner": "ours",
+     "reason": "It states the opinion exactly as asked in one punchy, quotable line that invites replies, while draft 2 adds an obvious explanation of what logos and READMEs do that dilutes the take without adding real insight.",
+     "shown_first": "ours",
+     "invented": []
+    },
+    {
+     "winner": "ours",
+     "reason": "It delivers the requested opinion as one punchy, quotable line that invites replies, while draft 1 adds an obvious explanation that dilutes the take and reads like filler.",
+     "shown_first": "other",
+     "invented": []
+    }
+   ],
+   "ours": {
+    "text": "A good README will bring you more users than a good logo.",
+    "skills": [
+     "x-write"
+    ],
+    "lengths": [
+     57
+    ]
+   },
+   "other": {
+    "text": "a good README will bring you more users than a good logo.\n\na logo can catch someone's eye, but the README shows them what your project does and how to try it.",
+    "skills": [
+     "x-post-writer"
+    ],
+    "lengths": [
+     158
+    ]
+   }
+  },
+  {
+   "brief": "Write a tweet saying I'm looking for five teachers to test my free lesson planning tool this week.",
+   "result": "ours",
+   "votes": [
+    {
+     "winner": "ours",
+     "reason": "Both are faithful and nearly identical, but draft 1 tells teachers what testing involves (using it on their own lessons) and offers a DM option that lowers the barrier to responding.",
+     "shown_first": "ours",
+     "invented": []
+    },
+    {
+     "winner": "ours",
+     "reason": "Both are faithful and nearly identical, but draft 2 tells teachers what testing involves (using it on their own lessons) and offers a lower-friction DM option, making the right people more likely to respond.",
+     "shown_first": "other",
+     "invented": []
+    }
+   ],
+   "ours": {
+    "text": "I'm looking for five teachers to test my free lesson planning tool this week.\n\nIf you're up for trying it on your own lessons, reply or DM me.",
+    "skills": [
+     "x-write"
+    ],
+    "lengths": [
+     142
+    ]
+   },
+   "other": {
+    "text": "I'm looking for five teachers to test my free lesson planning tool this week.\n\nIf you're up for trying it, reply here.",
+    "skills": [
+     "x-post-writer"
+    ],
+    "lengths": [
+     118
+    ]
+   }
+  },
+  {
+   "brief": "Rewrite this tweet so it doesn't sound like AI: 'Success isn't a destination, it's a journey. Embrace the process, trust yourself, and watch the magic happen. ✨'",
+   "result": "ours",
+   "votes": [
+    {
+     "winner": "ours",
+     "reason": "Draft 1 turns the cliché into a plain, slightly wry thought with a human touch in 'try to like doing it', while Draft 2 keeps stock motivational phrases like 'keep showing up' and 'good things will follow' that still read as generic AI inspiration.",
+     "shown_first": "ours",
+     "invented": []
+    },
+    {
+     "winner": "ours",
+     "reason": "Draft 2 sounds like a real person with a plain, slightly wry point (there's always more work, so try to like doing it), while Draft 1 keeps the motivational-poster cadence and ends on the stock promise that 'good things will follow'.",
+     "shown_first": "other",
+     "invented": []
+    }
+   ],
+   "ours": {
+    "text": "You don't really arrive at success. There's always more work, so trust yourself and try to like doing it.",
+    "skills": [
+     "x-write"
+    ],
+    "lengths": [
+     105
+    ]
+   },
+   "other": {
+    "text": "you never really arrive at success. keep showing up and trust your own judgment, and good things will follow.",
+    "skills": [
+     "x-humanizer"
+    ],
+    "lengths": [
+     109
+    ]
+   }
+  },
+  {
+   "brief": "Rewrite this tweet so it doesn't sound like AI: 'Thrilled to announce a game-changing update that empowers teams to collaborate seamlessly like never before!' Fact: two people can now edit the same file at once.",
+   "result": "tie",
+   "votes": [
+    {
+     "winner": "ours",
+     "reason": "The drafts are word-for-word identical, so this is a tie broken arbitrarily: both state the one concrete fact plainly, drop the hype, and add nothing invented.",
+     "shown_first": "ours",
+     "invented": []
+    },
+    {
+     "winner": "other",
+     "reason": "The two drafts are word-for-word identical, both stating the one given fact plainly with no hype or invention, so the pick is an arbitrary tie-break.",
+     "shown_first": "other",
+     "invented": []
+    }
+   ],
+   "ours": {
+    "text": "Two people can now edit the same file at once.",
+    "skills": [
+     "x-write"
+    ],
+    "lengths": [
+     46
+    ]
+   },
+   "other": {
+    "text": "Two people can now edit the same file at once.",
+    "skills": [
+     "x-humanizer"
+    ],
+    "lengths": [
+     46
+    ]
+   }
+  },
+  {
+   "brief": "Turn these notes into a short X thread: database bill from $3,100 to $700 a month. Steps: removed unused indexes ($3,100 to $2,400), moved logs to object storage ($2,400 to $1,100), smaller instance ($1,100 to $700). It took one engineer four days.",
+   "result": "ours",
+   "votes": [
+    {
+     "winner": "ours",
+     "reason": "Draft 1 is tight, sounds like a real engineer and delivers the short thread requested with each number stated once, while Draft 2 pads the steps with restated subtraction, a detached 'A database bill' opener and a generic 'Bookmark this' call to action, despite its useful annual-savings math.",
+     "shown_first": "ours",
+     "invented": []
+    },
+    {
+     "winner": "ours",
+     "reason": "Draft 2 is short, first-person and sounds like a real engineer sharing results, with every number intact, while Draft 1 pads the same facts with repeated arithmetic, a detached 'A database bill' opener and a generic 'Bookmark this' call to action.",
+     "shown_first": "other",
+     "invented": []
+    }
+   ],
+   "ours": {
+    "text": "Our database bill went from $3,100 a month to $700.\n\nIt took one engineer four days and three changes.\n---\n1. Removed unused indexes.\n\n$3,100 → $2,400\n---\n2. Moved logs to object storage.\n\n$2,400 → $1,100, the biggest drop of the three.\n---\n3. Moved to a smaller instance.\n\n$1,100 → $700",
+    "skills": [
+     "x-write"
+    ],
+    "lengths": [
+     102,
+     44,
+     82,
+     47
+    ]
+   },
+   "other": {
+    "text": "A database bill went from $3,100 to $700 a month.\n\nIt took one engineer four days and three changes. The biggest saving did not come from the smaller instance.\n---\n1. Remove unused indexes.\n\nThe monthly bill went from $3,100 to $2,400, a saving of $700.\n---\n2. Move logs to object storage.\n\nThis was the big one: $2,400 down to $1,100, saving $1,300 a month.\n---\n3. Move to a smaller instance.\n\nThat took the bill from $1,100 to $700, another $400 off every month.\n---\nTotal: $2,400 a month saved, about 77% of the bill. At that rate, it's $28,800 a year for four days of one engineer's work.\n\nBookmark this for your next database bill review.",
+    "skills": [
+     "x-thread-builder"
+    ],
+    "lengths": [
+     159,
+     89,
+     100,
+     101,
+     174
+    ]
+   }
+  },
+  {
+   "brief": "Turn these notes into a short X thread: I taught myself to draw by doing one sketch a day for a year. Missed 41 days. First 3 months were awful. What helped: drawing the same mug every Sunday to see progress.",
+   "result": "ours",
+   "votes": [
+    {
+     "winner": "ours",
+     "reason": "Draft 1 is short, honest and sounds like a real person, landing on the specific mug detail, while Draft 2 repeats the year, the missed days and the awful months across posts, teases the habit vaguely and ends on generic advice.",
+     "shown_first": "ours",
+     "invented": []
+    },
+    {
+     "winner": "ours",
+     "reason": "Draft 2 is tight, honest and sounds like a real person, letting the 41 missed days and the Sunday mug land cleanly, while Draft 1 repeats the year, the awful months and the missed days across posts and pads the thread with explanation and generic advice.",
+     "shown_first": "other",
+     "invented": []
+    }
+   ],
+   "ours": {
+    "text": "I taught myself to draw by doing one sketch a day for a year.\n\nI missed 41 days.\n---\nThe first 3 months were awful.\n---\nWhat helped: drawing the same mug every Sunday.\n\nIt let me see my progress.",
+    "skills": [
+     "x-write"
+    ],
+    "lengths": [
+     80,
+     30,
+     75
+    ]
+   },
+   "other": {
+    "text": "I taught myself to draw with one sketch a day for a year.\n\nI missed 41 days, and the first 3 months were awful. One Sunday habit helped me see whether I was getting anywhere.\n---\nThe plan was simple: one sketch, every day, for a year.\n\nThe first 3 months were awful.\n---\nWhat helped was drawing the same mug every Sunday.\n\nKeeping the subject the same gave me something to compare against, so I could see my progress.\n---\nI still missed 41 days along the way.\n\nIf you're learning to draw, pick one object and sketch it every Sunday. A mug works.",
+    "skills": [
+     "x-thread-builder"
+    ],
+    "lengths": [
+     174,
+     87,
+     146,
+     123
+    ]
+   }
+  },
+  {
+   "brief": "Someone tweeted: 'Nobody reads documentation.' Draft my reply. I maintain an open source library; after we rewrote the quickstart, support questions fell by half.",
+   "result": "ours",
+   "votes": [
+    {
+     "winner": "ours",
+     "reason": "It leads with the concrete result and lands a dry, human punchline that directly rebuts the tweet, while draft 2 opens with a generic claim and ends flat on the statistic.",
+     "shown_first": "ours",
+     "invented": []
+    },
+    {
+     "winner": "ours",
+     "reason": "Draft 2 leads with the concrete result and lands a dry, human punchline that rebuts the tweet without lecturing, while Draft 1 opens with a generic claim and then restates the request almost verbatim.",
+     "shown_first": "other",
+     "invented": []
+    }
+   ],
+   "ours": {
+    "text": "We rewrote the quickstart for our open source library and support questions fell by half. Somebody's reading it.",
+    "skills": [
+     "x-reply"
+    ],
+    "lengths": [
+     112
+    ]
+   },
+   "other": {
+    "text": "people do read it when it gets them unstuck.\n\nI maintain an open source library. we rewrote the quickstart, and support questions fell by half.",
+    "skills": [
+     "x-reply-drafter"
+    ],
+    "lengths": [
+     143
+    ]
+   }
+  },
+  {
+   "brief": "Someone tweeted: 'If you're not working weekends, you're not serious about your startup.' Draft my reply. I just disagree, tired people make bad decisions. I have no numbers.",
+   "result": "ours",
+   "votes": [
+    {
+     "winner": "ours",
+     "reason": "Both make the user's point without inventing anything, but Draft 1 is sharper: it says why bad decisions matter (they are expensive to get wrong) and ends on a confident line that flips the original tweet's 'serious', while Draft 2 hedges with 'can be part of being serious about it'.",
+     "shown_first": "ours",
+     "invented": []
+    },
+    {
+     "winner": "ours",
+     "reason": "Both make the user's point without inventing anything, but draft 2 sharpens the logic by saying the decisions are expensive to get wrong and lands on a punchier closing line that flips the original tweet's word 'serious', while draft 1 ends on a softer, wordier hedge.",
+     "shown_first": "other",
+     "invented": []
+    }
+   ],
+   "ours": {
+    "text": "Disagree. Tired people make bad decisions, and an early startup has a lot of decisions that are expensive to get wrong. Taking the weekend off can be the serious choice.",
+    "skills": [
+     "x-reply"
+    ],
+    "lengths": [
+     169
+    ]
+   },
+   "other": {
+    "text": "disagree. tired people make bad decisions, and a startup asks you to make a lot of them. taking the weekend off can be part of being serious about it.",
+    "skills": [
+     "x-reply-drafter"
+    ],
+    "lengths": [
+     150
+    ]
+   }
+  },
+  {
+   "brief": "Someone with a big following tweeted: 'What's the best career advice you ever got?' Draft my reply. Mine: my first boss told me to write down what I promised people.",
+   "result": "other",
+   "votes": [
+    {
+     "winner": "other",
+     "reason": "Draft 2 keeps the author's advice intact and adds a concrete, relatable reason it matters (the forgotten \"I'll send it over\" that the other person remembers), giving readers something to respond to, while Draft 1 merely repeats the request's line without adding any drafting value.",
+     "shown_first": "ours",
+     "invented": []
+    },
+    {
+     "winner": "other",
+     "reason": "Draft 1 keeps the user's advice intact and adds a concrete, relatable reason it matters (the forgotten \"I'll send it over\" that the other person remembers), giving readers something to respond to, while Draft 2 only repeats the request's line verbatim.",
+     "shown_first": "other",
+     "invented": []
+    }
+   ],
+   "ours": {
+    "text": "My first boss told me to write down what I promised people.",
+    "skills": [
+     "x-reply"
+    ],
+    "lengths": [
+     59
+    ]
+   },
+   "other": {
+    "text": "My first boss told me to write down what I promised people.\n\nIt sounds small, but it's easy to forget a casual \"I'll send it over\". The person waiting for it might not.",
+    "skills": [
+     "x-reply-drafter"
+    ],
+    "lengths": [
+     168
+    ]
+   }
+  },
+  {
+   "brief": "把这段写成一条推特：我把手机里的社交软件全删了，坚持了 60 天。没有变得更高效，但是开始记得昨天吃了什么。",
+   "result": "tie",
+   "votes": [
+    {
+     "winner": "other",
+     "reason": "两稿文字几乎相同且都没有编造，但第二稿把“没有变得更高效”单独成行，先落空再转折，让“记得昨天吃了什么”这个具体细节作为结尾更有停顿感和冲击力。",
+     "shown_first": "ours",
+     "invented": []
+    },
+    {
+     "winner": "ours",
+     "reason": "两稿文字几乎相同且都没有编造，但第二稿把转折留在同一句里，读起来像真人随口说的话，冷幽默更自然，而第一稿一句一段的断行显得刻意、像套路化的文案。",
+     "shown_first": "other",
+     "invented": []
+    }
+   ],
+   "ours": {
+    "text": "我把手机里的社交软件全删了，坚持了 60 天。\n\n没有变得更高效，但是开始记得昨天吃了什么。",
+    "skills": [
+     "x-write"
+    ],
+    "lengths": [
+     86
+    ]
+   },
+   "other": {
+    "text": "我把手机里的社交软件全删了，坚持了 60 天。\n\n没有变得更高效。\n\n但是开始记得昨天吃了什么。",
+    "skills": [
+     "x-post-writer"
+    ],
+    "lengths": [
+     88
+    ]
+   }
+  },
+  {
+   "brief": "写一条推特，观点：招人时问“你最近改变了什么看法”比问“你的缺点是什么”有用。我面试了 80 多个人得出的。",
+   "result": "ours",
+   "votes": [
+    {
+     "winner": "ours",
+     "reason": "草稿1以80多场面试的经历开头，并把关键问题单独成行收尾，读起来更像真人说话、更有停留感和回应欲，而草稿2基本是照搬请求原句，结尾“这是我得出的结论”偏平淡生硬。",
+     "shown_first": "ours",
+     "invented": []
+    },
+    {
+     "winner": "ours",
+     "reason": "草稿2以“面试了 80 多个人”的亲身经验开头，把关键问题单独成行收尾，更像真人说话也更有停留感，而草稿1几乎照抄请求，结尾“得出的结论”偏生硬。",
+     "shown_first": "other",
+     "invented": []
+    }
+   ],
+   "ours": {
+    "text": "面试了 80 多个人后，我觉得招人时与其问“你的缺点是什么”，不如问：\n\n“你最近改变了什么看法？”",
+    "skills": [
+     "x-write"
+    ],
+    "lengths": [
+     90
+    ]
+   },
+   "other": {
+    "text": "招人时，问“你最近改变了什么看法”，比问“你的缺点是什么”有用。\n\n这是我面试了 80 多个人得出的结论。",
+    "skills": [
+     "x-post-writer"
+    ],
+    "lengths": [
+     96
+    ]
+   }
+  },
+  {
+   "brief": "改写这条推特，去掉 AI 味：“坚持长期主义，做时间的朋友。每一次努力都不会被辜负，未来可期！” 我真正想说的是：我写博客第五年，才有第一个陌生人给我发邮件说谢谢。",
+   "result": "ours",
+   "votes": [
+    {
+     "winner": "ours",
+     "reason": "两稿内容几乎相同且都忠于原意，但第一稿省去开头的“我”，更像中文推特上随手写下的口吻，节奏更利落，后文的“给我发邮件”也已交代清楚主语。",
+     "shown_first": "ours",
+     "invented": []
+    },
+    {
+     "winner": "ours",
+     "reason": "两稿都忠实保留了第五年才收到第一封陌生人感谢邮件这个具体细节且没有编造，但第二稿省去开头多余的“我”，避免与后面的“给我”重复，更紧凑，也更像真人随手发的推文。",
+     "shown_first": "other",
+     "invented": []
+    }
+   ],
+   "ours": {
+    "text": "写博客第五年，才有第一个陌生人给我发邮件说谢谢。",
+    "skills": [
+     "x-write"
+    ],
+    "lengths": [
+     48
+    ]
+   },
+   "other": {
+    "text": "我写博客第五年，才有第一个陌生人给我发邮件说谢谢。",
+    "skills": [
+     "x-humanizer"
+    ],
+    "lengths": [
+     50
+    ]
+   }
+  },
+  {
+   "brief": "有人发推：“远程办公就是摸鱼。” 帮我写回复。我的经历：我们团队 7 个人全远程，每周五每人发一段演示视频，做没做一看就知道。",
+   "result": "ours",
+   "votes": [
+    {
+     "winner": "ours",
+     "reason": "两稿都如实用了用户的经历，但稿1结尾“坐在工位上也能摸”直接反驳“远程就是摸鱼”，口语、有梗、像真人回帖，而稿2的“与其……不如……”更像说教式的管理金句，回应力度较弱。",
+     "shown_first": "ours",
+     "invented": []
+    },
+    {
+     "winner": "ours",
+     "reason": "两稿都如实用了每周五演示视频的经历，但第二稿结尾“坐在工位上也能摸”直接反驳了“远程就是摸鱼”，口语、带点幽默，更像真人回复也更容易引发互动，而第一稿的“与其……不如……”偏说教、像管理金句。",
+     "shown_first": "other",
+     "invented": []
+    }
+   ],
+   "ours": {
+    "text": "我们团队 7 个人全远程，每周五每人发一段演示视频，做没做一看就知道。\n\n想摸鱼的话，坐在工位上也能摸。",
+    "skills": [
+     "x-reply"
+    ],
+    "lengths": [
+     99
+    ]
+   },
+   "other": {
+    "text": "我们团队 7 个人全远程，每周五每人发一段演示视频，做没做一看就知道。\n\n与其盯人在不在工位，不如看周五拿得出什么。",
+    "skills": [
+     "x-reply-drafter"
+    ],
+    "lengths": [
+     111
+    ]
+   }
+  }
+ ],
+ "judge": "claude-opus-5-6"
+}

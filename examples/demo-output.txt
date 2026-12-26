@@ -1,0 +1,25 @@
+SYNTHETIC DATA: made-up account, simulated clock
+
+Setup     20 past posts, median 889 impressions at 48 hours
+Rule R1   Open with the mistake, not the lesson (testing)
+
+P1   said 70%    1732 vs    889   hit
+P2   said 70%     908 vs    903   hit
+P3   said 70%    1044 vs    906   hit
+P4   said 70%     909 vs    908   hit
+P5   said 70%    2674 vs    908   hit
+P6   said 70%    1057 vs    908   hit
+P7   said 70%     887 vs    908   miss
+P8   said 70%     827 vs    908   miss
+P9   said 70%     381 vs    908   miss
+P10  said 70%    2611 vs    908   hit
+P11  said 70%    1188 vs    908   hit
+P12  said 70%    1400 vs    908   hit
+P13  said 70%    2168 vs    923   hit
+P14  said 70%    1212 vs    944   hit
+P15  said 70%    3033 vs    944   hit
+P16  said 70%    1769 vs    996   hit
+
+Review    13 of 16 beat the median; proposal: supported
+Approved  R1 is now in the playbook as supported, and its count starts again
+Accuracy  Brier 0.165 (0.25 is what guessing scores; lower is better)

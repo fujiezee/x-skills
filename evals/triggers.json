@@ -1,0 +1,20 @@
+[
+ {"prompt": "Learn my X voice from these posts: 'Shipped at 2am. Broke at 2:05.' 'Rewrote it. Same bug.'", "skill": "x-setup"},
+ {"prompt": "I just exported my X analytics as a CSV, get me set up so we have a baseline", "skill": "x-setup"},
+ {"prompt": "学习一下我的推特文风，我想开始认真做推特", "skill": "x-setup"},
+ {"prompt": "What should I tweet about today? I build developer tools.", "skill": "x-radar"},
+ {"prompt": "帮我找几条值得回复的推特帖子，AI 编程方向", "skill": "x-radar"},
+ {"prompt": "Turn these notes into a thread for X: we cut CI from 40 to 6 minutes by caching docker layers and splitting tests", "skill": "x-write"},
+ {"prompt": "把这段写成一条推特：我们把价格翻倍，流失率没有变化", "skill": "x-write"},
+ {"prompt": "This tweet sounds like AI, fix it: 'Unlock your potential. The future of work is here.'", "skill": "x-write"},
+ {"prompt": "Someone tweeted 'Unit tests are a waste of time for startups'. What should I reply?", "skill": "x-reply"},
+ {"prompt": "这条推特我该怎么回复：“独立开发者不需要做营销，产品好自然有人用”", "skill": "x-reply"},
+ {"prompt": "How did my tweets do this week? Here are the numbers: post A 1200 views, post B 300 views", "skill": "x-review"},
+ {"prompt": "复盘一下我最近的推特，看看哪些有效", "skill": "x-review"},
+ {"prompt": "Write a LinkedIn post about our new office", "skill": null},
+ {"prompt": "Write a Python function that calls the Twitter API with retries", "skill": null},
+ {"prompt": "Solve for x: 3x + 5 = 20", "skill": null},
+ {"prompt": "帮我写一封请假邮件", "skill": null},
+ {"prompt": "Reply to this code review comment: 'why not use a map here?'", "skill": null},
+ {"prompt": "Review the performance of this SQL query: select * from orders", "skill": null}
+]
