@@ -1,0 +1,39 @@
+{
+  "name": "x-skills",
+  "description": "Five agent skills for growing an X (Twitter) account: predict each post, check the real result, and keep what works for you.",
+  "version": "0.1.0",
+  "author": {
+    "name": "fujiezee",
+    "url": "https://github.com/fujiezee"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/fujiezee/x-skills",
+  "repository": "https://github.com/fujiezee/x-skills",
+  "keywords": [
+    "x",
+    "twitter",
+    "social-media",
+    "writing",
+    "analytics",
+    "agent-skills"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "X Skills",
+    "shortDescription": "Predict, publish, measure, improve on X.",
+    "longDescription": "Five agent skills for growing an X (Twitter) account: predict each post, check the real result, and keep what works for you.",
+    "developerName": "fujiezee",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/fujiezee/x-skills",
+    "defaultPrompt": [
+      "Learn my X voice from these posts.",
+      "Write an X post from my notes.",
+      "Review how my X posts did."
+    ]
+  }
+}

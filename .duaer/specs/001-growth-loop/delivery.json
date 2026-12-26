@@ -1,0 +1,11 @@
+{
+  "id": "001-growth-loop",
+  "status": "accepted",
+  "verification": {
+    "unit_tests": "28 passed on Python 3.9 and 3.12",
+    "triggers": "18 of 18",
+    "comparison": "round 1: 8-11-1, round 2: 12-3-5",
+    "installation": "Claude Code, Codex, skills CLI",
+    "waived": ["live X API", "Codex behaviour", "CI on Windows and Linux before first push"]
+  }
+}
