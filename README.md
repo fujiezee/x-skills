@@ -1,5 +1,10 @@
 # x-skills
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png">
+  <img src="assets/hero-light.png" alt="Call it before you post. Check it after. A chart of 16 synthetic posts: 13 beat the account's usual views, so the rule being tested is supported.">
+</picture>
+
 Agent skills that learn what works for **your** X (Twitter) account. Each post
 starts with a prediction, gets checked against the real numbers, and updates a
 playbook that is yours alone.
@@ -11,17 +16,12 @@ playbook that is yours alone.
 
 Then ask: *"Write a tweet: we doubled our price and churn didn't change."*
 
-What the loop looks like (synthetic data, from [`examples/demo.py`](examples/demo.py)):
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/loop-dark.png">
+  <img src="assets/loop-light.png" alt="Predict before you post, publish it yourself, measure after 48 hours, update the playbook once you approve.">
+</picture>
 
-```text
-Rule R1   Open with the mistake, not the lesson (testing)
-
-P9   said 70%     381 vs    908   miss
-P10  said 70%    2611 vs    908   hit
-...
-Review    13 of 16 beat the median; proposal: supported
-Accuracy  Brier 0.165 (0.25 is what guessing scores; lower is better)
-```
+Run it yourself on made-up data: `python3 examples/demo.py`.
 
 ## Skills
 
@@ -75,26 +75,13 @@ timing, and luck always play a part. Details: [method](shared/references/method.
 Claims about ranking link to a pinned commit of
 [X's published code](shared/references/ranking.md), and guesses are labelled as guesses.
 
-## Compared with another X skill set
-
-We compared drafts with [sergebulaev/x-skills](https://github.com/sergebulaev/x-skills),
-using the same model, 20 briefs a round, and a judge that did not know the source.
-
-| Round | We won | They won | Tie |
-|---|---|---|---|
-| 1 | 8 | 11 | 1 |
-| 2, new briefs after we improved our writing rules | 12 | 3 | 5 |
-
-We wrote the briefs, and the judge is an AI model. Many drafts were nearly
-identical. This tests drafting without a voice profile; it says nothing about
-reach on X. All prompts, drafts, and votes are in [`evals`](evals).
-
 ## Development
 
 ```bash
 python3 tools/sync.py                    # after editing shared/
 python3 -m unittest discover -s tests
 python3 evals/run.py triggers            # uses your Claude account
+python3 tools/render_images.py           # redraw the images, needs Chrome
 ```
 
 MIT license.

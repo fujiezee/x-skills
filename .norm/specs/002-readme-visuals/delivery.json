@@ -1,0 +1,9 @@
+{
+  "id": "002-readme-visuals",
+  "status": "accepted",
+  "verification": {
+    "unit_tests": "28 passed",
+    "security": "clean",
+    "images": "viewed in light and dark, and at README width"
+  }
+}
