@@ -4,7 +4,8 @@
   python3 evals/run.py triggers
   python3 evals/run.py compare --other <path to another plugin>
 
-Each case runs in an empty folder with only the tested plugin loaded.
+Each case runs in an empty folder with the tested plugin. Personal CLAUDE.md
+files are switched off, but your own installed skills stay visible to both sides.
 Comparison: both plugins get the same brief and model. A judge that knows
 neither source sees each pair twice, in both orders. A win needs both votes.
 """
@@ -44,12 +45,12 @@ Answer with JSON only: {{"winner": 1 or 2, "reason": "one sentence", "invented_1
 
 
 def claude(prompt, model, plugin=None, stop_at_skill=False, timeout=240):
-    cmd = ["claude", "-p", prompt, "--model", model, "--setting-sources", "project", "--strict-mcp-config",
+    cmd = ["claude", "-p", prompt, "--model", model, "--strict-mcp-config",
            "--no-session-persistence", "--output-format", "stream-json", "--verbose"]
     cmd += ["--plugin-dir", str(plugin), "--allowedTools", "Skill", "Read", "Bash(python3:*)"] if plugin else ["--tools", ""]
     skills, answer = [], ""
     with tempfile.TemporaryDirectory() as work:
-        env = {**os.environ, "X_SKILLS_HOME": f"{work}/x-data"}
+        env = {**os.environ, "X_SKILLS_HOME": f"{work}/x-data", "CLAUDE_CODE_DISABLE_CLAUDE_MDS": "1"}
         p = subprocess.Popen(cmd, cwd=work, env=env, stdin=subprocess.DEVNULL, stdout=subprocess.PIPE,
                              stderr=subprocess.DEVNULL, encoding="utf-8")
         import threading
@@ -69,8 +70,12 @@ def claude(prompt, model, plugin=None, stop_at_skill=False, timeout=240):
                         break
                 elif e.get("type") == "result":
                     answer = e.get("result") or ""
+                    if e.get("is_error"):
+                        raise RuntimeError(f"claude failed: {answer[:200]}")
         finally:
             timer.cancel()
+            if p.poll() is None:
+                p.kill()
             p.stdout.close()
             p.wait()
     return skills, answer
