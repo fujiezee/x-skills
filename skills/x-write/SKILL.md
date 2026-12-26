@@ -16,7 +16,8 @@ Missing setup never blocks a draft.
 2. **Draft** one version. Offer a second only if it takes a truly different angle.
    Apply `supported` rules unless they hurt this post, and at most one
    `testing` rule.
-3. **Edit** against `writing.md`, then compare with the sample posts: would a
+3. **Edit** against `writing.md`. Read the draft next to what the user gave you:
+   if theirs was stronger anywhere, restore it. Then compare with the sample posts: would a
    follower notice someone else wrote it?
 4. **Count** with `xloop.py count`. Fix anything too long.
 5. **Show** the final post first, ready to copy. Add at most two short lines:

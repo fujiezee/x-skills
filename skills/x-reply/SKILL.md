@@ -21,7 +21,7 @@ Read `references/ground-rules.md` and `references/writing.md`. Read
    own followers need the point and it stands alone.
 5. **Write** one reply, usually one to three sentences. No opening praise, no
    summary of the post, no pitch or link unless asked. Disagree with the
-   claim, not the person.
+   claim, not the person. If the user's own answer already works, send that.
 6. **Count** with `xloop.py count`.
 
 For replies under the user's own post, answer questions and real objections

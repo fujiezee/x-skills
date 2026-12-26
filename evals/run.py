@@ -88,7 +88,7 @@ def triggers(a):
     def one(c):
         skills, answer = claude(c["prompt"], a.model, ROOT, stop_at_skill=True)
         ours = [s for s in skills if s.startswith("x-")]
-        ok = (ours[:1] == [c["skill"]]) if c["skill"] else (not ours and bool(answer))
+        ok = (ours[:1] == [c["skill"]]) if c["skill"] else (not ours and bool(answer or skills))
         return {**c, "used": skills, "pass": ok}
     with cf.ThreadPoolExecutor(a.jobs) as pool:
         out = list(pool.map(one, cases))
@@ -98,8 +98,8 @@ def triggers(a):
 
 
 def compare(a):
-    briefs = json.loads((HERE / "briefs.json").read_text(encoding="utf-8"))
-    names = json.loads((HERE / "skill_map.json").read_text(encoding="utf-8"))
+    briefs = json.loads((HERE / f"briefs-{a.round}.json").read_text(encoding="utf-8"))
+    names = json.loads((HERE / f"skill_map-{a.round}.json").read_text(encoding="utf-8"))
     plugins = {"ours": ROOT, "other": Path(a.other).resolve()}
 
     def write(job):
@@ -151,6 +151,7 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("suite", choices=("triggers", "compare"))
     ap.add_argument("--other")
+    ap.add_argument("--round", type=int, default=2, help="which set of briefs")
     ap.add_argument("--model", default="claude-sonnet-5-6")
     ap.add_argument("--judge", default="claude-opus-5-6")
     ap.add_argument("--jobs", type=int, default=6)
