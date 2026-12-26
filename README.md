@@ -75,6 +75,11 @@ timing, and luck always play a part. Details: [method](shared/references/method.
 Claims about ranking link to a pinned commit of
 [X's published code](shared/references/ranking.md), and guesses are labelled as guesses.
 
+## More skills
+
+- [reddit-skills](https://github.com/fujiezee/reddit-skills): check a
+  community's rules before you post on Reddit, and learn from what gets removed.
+
 ## Development
 
 ```bash
