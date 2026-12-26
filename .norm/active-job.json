@@ -1,6 +1,6 @@
 {
-  "featureDirectory": ".norm/specs/002-readme-visuals",
-  "feature": "002-readme-visuals",
-  "branch": "feat/readme-visuals",
+  "featureDirectory": ".norm/specs/003-remove-comparison",
+  "feature": "003-remove-comparison",
+  "branch": "feat/remove-comparison",
   "source": "norm-do"
 }

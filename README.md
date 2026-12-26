@@ -80,7 +80,7 @@ Claims about ranking link to a pinned commit of
 ```bash
 python3 tools/sync.py                    # after editing shared/
 python3 -m unittest discover -s tests
-python3 evals/run.py triggers            # uses your Claude account
+python3 evals/run.py                     # uses your Claude account
 python3 tools/render_images.py           # redraw the images, needs Chrome
 ```
 
