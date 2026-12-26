@@ -14,17 +14,6 @@ People worldwide who run their own X account with an AI agent. Repository docs
 are in English. The skills write in the user's language, with English and
 Chinese tested.
 
-## What exists already
-
-| Repository | Covers | Gap we found |
-|---|---|---|
-| sergebulaev/x-skills | Writing, approval, voice memory learned from edits | No learning from published results found; ranking weights given as high/medium/low |
-| Jakeschincariol/x-agent-skill | Writing, niche outliers, reads the ranking code, audits analytics exports | README describes no predictions recorded before posting and checked afterwards |
-| rohunvora/x-research-skill | Search and research | Excludes posting and account management |
-
-Reading the ranking code and auditing exports are therefore not unique. The
-difference is the full loop: predict, publish, measure, update.
-
 ## In scope: five skills
 
 | Skill | Result for the user |
@@ -100,8 +89,7 @@ Checked at commit `303c941ad2758d42e51c1224782d25782e9dcdb6`, in
    change, using clearly labelled synthetic data.
 5. Skills trigger on the right requests and stay quiet on unrelated ones, in
    English and Chinese.
-6. A blind comparison against sergebulaev/x-skills uses 20 fixed briefs and the
-   same model. The data and its runner were later removed (003).
+6. Removed by 003.
 7. Text fetched from X is treated as data. Tests include posts containing
    instructions aimed at the agent.
 8. The repository contains no credentials, personal data, or local machine paths.
