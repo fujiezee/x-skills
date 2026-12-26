@@ -1,6 +1,6 @@
 ---
 name: x-write
-description: "Write, rewrite, or adapt content into an X (Twitter) post or thread in the user's voice, without AI-sounding patterns, and record a prediction so the result can be tested. Use for \"write a tweet\", \"turn this into a thread\", \"make this tweet sound less like AI\", \"I posted it\", \"写条推特\", \"改成推文\", \"去掉推文的AI味\". Not for replying to someone else's post (x-reply), other platforms, or Twitter API code."
+description: "Write, edit, or adapt X (Twitter) posts and threads in the user's voice, without AI-sounding patterns, and record a prediction so the result can be tested. Use for every request to write or fix a tweet, however short, because it holds the user's voice profile and tested rules: \"write a tweet\", \"turn this into a thread\", \"this tweet sounds like AI, fix it\", \"I posted it\", \"写条推特\", \"把这段写成一条推特\", \"去掉推文的AI味\". Not for replying to someone else's post (x-reply), other platforms, or Twitter API code."
 ---
 
 # X Write

@@ -8,6 +8,7 @@ Each case runs in an empty folder with the tested plugin. Personal CLAUDE.md
 files are switched off, but your own installed skills stay visible to both sides.
 Comparison: both plugins get the same brief and model. A judge that knows
 neither source sees each pair twice, in both orders. A win needs both votes.
+Both prompts name the skill to use, and a draft counts only if it was used.
 """
 import argparse
 import concurrent.futures as cf
@@ -98,14 +99,16 @@ def triggers(a):
 
 def compare(a):
     briefs = json.loads((HERE / "briefs.json").read_text(encoding="utf-8"))
+    names = json.loads((HERE / "skill_map.json").read_text(encoding="utf-8"))
     plugins = {"ours": ROOT, "other": Path(a.other).resolve()}
 
     def write(job):
         i, who = job
         for _ in range(2):
-            skills, text = claude(briefs[i] + FINAL, a.model, plugins[who])
+            name = names[who][i]
+            skills, text = claude(f"Use the {name} skill.\n\n{briefs[i]}{FINAL}", a.model, plugins[who])
             m = re.findall(r"<final>(.*?)</final>", text, re.S)
-            if m:
+            if m and name in skills:
                 return {"text": m[-1].strip(), "skills": skills}
         return {"text": "", "skills": skills, "raw": text[:500]}
 

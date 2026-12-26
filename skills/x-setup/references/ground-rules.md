@@ -1,6 +1,7 @@
 # Ground rules
 
-**Running the tools.** `scripts/` sits next to this skill's `SKILL.md`. Run
+**Running the tools.** `scripts/` is in this skill's own folder, whose path you
+were given when the skill loaded; do not search for it. Run
 `python3 <skill folder>/scripts/xloop.py ...` with the full path (`python` on
 Windows). Start with `where`: it prints the data folder and whether a profile
 exists. If there is no shell, do the work in chat, say that nothing was saved,
