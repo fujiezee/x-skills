@@ -5,7 +5,7 @@
 - [x] Five skills, shared references, and per-skill copies
 - [x] Claude Code, Codex, and skills CLI installation
 - [x] Unit tests, synthetic demo, and CI
-- [x] Trigger evals and blind comparison, both rounds published
+- [x] Trigger evals
 - [x] README and privacy check
 
 Not verified: the live X API (no credentials), skill behaviour inside Codex
