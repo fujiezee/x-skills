@@ -1,6 +1,6 @@
 # 001: X skills with a growth loop
 
-Status: awaiting confirmation
+Status: accepted
 
 ## Goal
 
@@ -109,7 +109,7 @@ Checked at commit `303c941ad2758d42e51c1224782d25782e9dcdb6`, in
 9. The README states what it does, how to install it, and one real example
    within the first screen.
 
-## Defaults to confirm
+## Confirmed defaults
 
 - Repository name `x-skills`, MIT license
 - Goal: adoption and reputation, with no product promotion
