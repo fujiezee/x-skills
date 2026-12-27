@@ -83,6 +83,8 @@ Claims about ranking link to a pinned commit of
   real experience into Xiaohongshu (RedNote) notes, and learn from your numbers.
 - [launch-skills](https://github.com/fujiezee/launch-skills): decide whether a
   product is ready for Show HN or Product Hunt, prepare, and read the result.
+- [interview-skills](https://github.com/fujiezee/interview-skills): plan customer
+  interviews, keep quotes checked word for word, and count what people did.
 
 ## Development
 
